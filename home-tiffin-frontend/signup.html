@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up | HOME TIFFIN</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="signup">
+  <header class="header">
+    <a class="logo" href="index.html"><span>HOME</span> TIFFIN</a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="kitchens.html">Explore</a>
+      <a href="chef.html">Cook with us</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="card form-card">
+      <h1>Create your account</h1>
+      <p class="tagline">Ghar Jaisa Khana, Ab Aapke Paas.</p>
+      <form id="form">
+        <label>Full name <input name="name" required maxlength="120"></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Password (8+ characters) <input type="password" name="password" required minlength="8" autocomplete="new-password"></label>
+        <button class="btn full">Sign up</button>
+      </form>
+      <div id="verify" hidden>
+        <p>We sent you an email. Open the link in it to verify your account.</p>
+        <form id="verify-form" hidden>
+          <label>Or enter the code <input name="code" required inputmode="numeric"></label>
+          <button class="btn full">Verify</button>
+        </form>
+      </div>
+      <p class="links"><span>Already registered?</span> <a href="login.html">Log in</a></p>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

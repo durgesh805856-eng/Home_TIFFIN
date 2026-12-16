@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cook with us | HOME TIFFIN</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="chef">
+  <header class="header">
+    <a class="logo" href="index.html"><span>HOME</span> TIFFIN</a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="kitchens.html">Explore</a>
+      <a href="chef.html">Cook with us</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div id="status" hidden></div>
+    <p id="loading" class="spinner"></p>
+    <form class="narrow" id="register" hidden>
+      <h1>Cook with HOME TIFFIN</h1>
+      <p>Tell us about you and your kitchen. Your PAN and bank details are visible only to you and our admin team.</p>
+      <fieldset class="card">
+        <legend>About you</legend>
+        <label>Full name <input name="full_name" required></label>
+        <label>Mobile number <input name="mobile" required inputmode="numeric" pattern="[6-9][0-9]{9}" title="10-digit Indian mobile number"></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Full address (kept private) <input name="address" required minlength="5"></label>
+        <label>Profile picture <input type="file" id="avatar" required accept="image/jpeg,image/png,image/webp"></label>
+      </fieldset>
+      <fieldset class="card">
+        <legend>Your kitchen</legend>
+        <label>Kitchen name <input name="kitchen_name" required placeholder="Sunita Ki Rasoi"></label>
+        <label>Area (shown to customers) <select name="area"></select></label>
+        <label>Kitchen photos (up to 6, public) <input type="file" id="photos" required multiple accept="image/jpeg,image/png,image/webp"></label>
+      </fieldset>
+      <fieldset class="card">
+        <legend>PAN and bank</legend>
+        <label>PAN <input name="pan" class="upper" required maxlength="10" pattern="[A-Za-z]{5}[0-9]{4}[A-Za-z]" placeholder="ABCDE1234F"></label>
+        <label>Account holder name <input name="bank_name" required></label>
+        <label>Account number <input name="bank_number" required inputmode="numeric" pattern="[0-9]{9,18}"></label>
+        <label>IFSC code <input name="ifsc" class="upper" required maxlength="11" pattern="[A-Za-z]{4}0[A-Za-z0-9]{6}" placeholder="SBIN0001234"></label>
+      </fieldset>
+      <fieldset class="card">
+        <legend>FSSAI</legend>
+        <label>FSSAI registration number (14 digits) <input name="fssai" required maxlength="14" inputmode="numeric" pattern="[0-9]{14}"></label>
+        <label>FSSAI certificate (PDF or photo, kept private) <input type="file" id="certificate" required accept=".pdf,image/jpeg,image/png"></label>
+      </fieldset>
+      <button class="btn full">Submit application</button>
+    </form>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

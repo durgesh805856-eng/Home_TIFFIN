@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile | HOME TIFFIN</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="profile">
+  <header class="header">
+    <a class="logo" href="index.html"><span>HOME</span> TIFFIN</a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="kitchens.html">Explore</a>
+      <a href="chef.html">Cook with us</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="narrow" id="content" hidden>
+      <h1>Your profile</h1>
+      <form class="card" id="profile-form">
+        <label>Email <input name="email" disabled></label>
+        <label>Full name <input name="full_name" required></label>
+        <label>Mobile number <input name="phone" inputmode="numeric" pattern="[6-9][0-9]{9}" title="10-digit Indian mobile number"></label>
+        <button class="btn">Save profile</button>
+      </form>
+      <h2>Saved addresses</h2>
+      <div id="addresses"><div class="spinner"></div></div>
+      <form class="card" id="address-form">
+        <h3 id="address-title">Add an address</h3>
+        <label>Label <input name="label" value="Home" required></label>
+        <label>House, street, landmark <input name="line1" required minlength="5"></label>
+        <label>Area <select name="area"></select></label>
+        <label>Pincode <input name="pincode" required inputmode="numeric" pattern="[1-9][0-9]{5}"></label>
+        <div class="actions">
+          <button class="btn green" id="address-save">Add address</button>
+          <button type="button" class="btn outline" id="address-cancel" hidden>Cancel</button>
+        </div>
+      </form>
+      <button type="button" class="btn outline full" id="logout">Log out</button>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

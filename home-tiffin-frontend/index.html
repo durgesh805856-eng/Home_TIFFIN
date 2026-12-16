@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | HOME TIFFIN</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <header class="header">
+    <a class="logo" href="index.html"><span>HOME</span> TIFFIN</a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="kitchens.html">Explore</a>
+      <a href="chef.html">Cook with us</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Ghar Jaisa Khana, <em>Ab Aapke Paas.</em></h1>
+      <div class="row">
+        <select id="area" aria-label="Delivery area"></select>
+        <button type="button" class="btn outline" id="locate">📍 My location</button>
+      </div>
+      <form class="row" action="kitchens.html">
+        <input name="q" placeholder="Search dal baati, dosa, thali…">
+        <button class="btn">Search</button>
+      </form>
+    </section>
+    <div id="content">
+      <h2>What are you craving?</h2>
+      <div class="categories" id="categories"></div>
+      <h2>Nearby home chefs</h2>
+      <div class="grid" id="nearby"><div class="spinner"></div></div>
+      <h2>Today&#39;s special</h2>
+      <div class="grid foods" id="specials"></div>
+      <h2>Popular homemade food</h2>
+      <div class="grid foods" id="popular"></div>
+      <h2>Recommended for you</h2>
+      <div class="grid foods" id="recommended"></div>
+      <h2>Best rated home chefs</h2>
+      <div class="grid" id="best"></div>
+      <p class="center"><a class="btn outline" href="kitchens.html">See all kitchens</a></p>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
