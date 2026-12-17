@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apply to become a home chef on HOME TIFFIN and share your homemade food with your community.">
+  <title>Cook with us | HOME TIFFIN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="chef">
+  <header class="header">
+    <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">🍲</span><span>HOME</span> TIFFIN</a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="kitchens.html">Explore</a>
+      <a href="chef.html">Cook with us</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div id="status" hidden></div>
+    <p id="loading" class="spinner"></p>
+    <form class="narrow" id="register" hidden>
+      <div class="page-hero page-hero-compact">
+        <span class="section-kicker">Become a home chef</span>
+        <h1>Cook with HOME TIFFIN</h1>
+        <p>Share your homemade recipes with people nearby. Tell us about you and your kitchen to get started.</p>
+      </div>
+
+      <fieldset class="card">
+        <legend>About you</legend>
+        <label>Full name
+          <input name="full_name" required placeholder="Your full name">
+        </label>
+        <label>Mobile number
+          <input name="mobile" required inputmode="numeric" pattern="[6-9][0-9]{9}" title="10-digit Indian mobile number" placeholder="10-digit mobile number">
+        </label>
+        <label>Email
+          <input type="email" name="email" required placeholder="you@example.com">
+        </label>
+        <label>Full address (kept private)
+          <input name="address" required minlength="5" placeholder="Your full address">
+        </label>
+        <label>Profile picture
+          <input type="file" id="avatar" required accept="image/jpeg,image/png,image/webp">
+        </label>
+      </fieldset>
+
+      <fieldset class="card">
+        <legend>Your kitchen</legend>
+        <label>Kitchen name
+          <input name="kitchen_name" required placeholder="e.g. Sunita Ki Rasoi">
+        </label>
+        <label>Area (shown to customers)
+          <select name="area"></select>
+        </label>
+        <label>Kitchen photos (up to 6, public)
+          <input type="file" id="photos" required multiple accept="image/jpeg,image/png,image/webp">
+        </label>
+      </fieldset>
+
+      <fieldset class="card">
+        <legend>PAN and bank</legend>
+        <p class="muted" style="font-size:13px; margin-top:4px;">Your PAN and bank details are visible only to you and our admin team.</p>
+        <label>PAN
+          <input name="pan" class="upper" required maxlength="10" pattern="[A-Za-z]{5}[0-9]{4}[A-Za-z]" placeholder="ABCDE1234F">
+        </label>
+        <label>Account holder name
+          <input name="bank_name" required placeholder="Name as per bank account">
+        </label>
+        <label>Account number
+          <input name="bank_number" required inputmode="numeric" pattern="[0-9]{9,18}" placeholder="Bank account number">
+        </label>
+        <label>IFSC code
+          <input name="ifsc" class="upper" required maxlength="11" pattern="[A-Za-z]{4}0[A-Za-z0-9]{6}" placeholder="SBIN0001234">
+        </label>
+      </fieldset>
+
+      <fieldset class="card">
+        <legend>FSSAI</legend>
+        <label>FSSAI registration number (14 digits)
+          <input name="fssai" required maxlength="14" inputmode="numeric" pattern="[0-9]{14}" placeholder="14-digit FSSAI number">
+        </label>
+        <label>FSSAI certificate (PDF or photo, kept private)
+          <input type="file" id="certificate" required accept=".pdf,image/jpeg,image/png">
+        </label>
+      </fieldset>
+
+      <button class="btn full" type="submit">Submit application</button>
+      <p class="muted" style="font-size:13px; text-align:center;">This is a demo form. No real application will be submitted.</p>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">🍲</span><span>HOME</span> TIFFIN</a>
+        <p>Homemade food from trusted local kitchens. Fresh, comforting, and made with love.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="kitchens.html">Explore</a>
+        <a href="login.html">Log in</a>
+      </div>
+      <div class="footer-copy">
+        <span>© 2026 HOME TIFFIN. A frontend demo project.</span>
+        <span>Made for home-cooked goodness.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Log in to HOME TIFFIN to order homemade food from local home chefs.">
+  <title>Log in | HOME TIFFIN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="login">
+  <header class="header">
+    <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">🍲</span><span>HOME</span> TIFFIN</a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="kitchens.html">Explore</a>
+      <a href="chef.html">Cook with us</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="auth-shell">
+      <div class="auth-aside" aria-hidden="true">
+        <span class="section-kicker">Welcome back</span>
+        <h2>Good food feels like home.</h2>
+        <p>Log in to discover fresh homemade meals from trusted local chefs in your neighborhood.</p>
+        <div class="auth-points">
+          <span><span class="dot"></span>Trusted home kitchens</span>
+          <span><span class="dot"></span>Fresh, comforting meals</span>
+          <span><span class="dot"></span>Simple and easy ordering</span>
+        </div>
+      </div>
+
+      <div class="card form-card">
+        <span class="section-kicker">Account</span>
+        <h1>Welcome back</h1>
+        <p class="tagline">Ghar Jaisa Khana, Ab Aapke Paas.</p>
+        <form id="form">
+          <label>Email
+            <input type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+          </label>
+          <label id="password-row">Password
+            <input type="password" name="password" required autocomplete="current-password" placeholder="Enter your password">
+          </label>
+          <label id="code-row" hidden>Code from your email
+            <input name="code" inputmode="numeric" autocomplete="one-time-code" placeholder="Enter code">
+          </label>
+          <button class="btn full" id="submit" type="submit">Log in</button>
+        </form>
+        <button type="button" class="btn outline full" id="otp" hidden>Log in with OTP</button>
+        <p class="links"><a href="forgot-password.html">Forgot password?</a> <a href="signup.html">Create account</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">🍲</span><span>HOME</span> TIFFIN</a>
+        <p>Homemade food from trusted local kitchens. Fresh, comforting, and made with love.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="kitchens.html">Explore</a>
+        <a href="signup.html">Sign up</a>
+      </div>
+      <div class="footer-copy">
+        <span>© 2026 HOME TIFFIN. A frontend demo project.</span>
+        <span>Made for home-cooked goodness.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

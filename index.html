@@ -1,0 +1,143 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HOME TIFFIN - Discover homemade food from trusted local home chefs in Jaipur. Fresh, comforting, and delivered to your door.">
+  <title>HOME TIFFIN | Homemade food, made with love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <header class="header">
+    <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">🍲</span><span>HOME</span> TIFFIN</a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="kitchens.html">Explore</a>
+      <a href="chef.html">Cook with us</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-label="Discover homemade food">
+      <div class="hero-content">
+        <p class="hero-kicker">Homemade in Jaipur</p>
+        <h1>Ghar Jaisa Khana, <em>Ab Aapke Paas.</em></h1>
+        <p class="hero-sub">Discover comforting homemade meals from trusted local home chefs. Freshly cooked, thoughtfully packed, and delivered with care.</p>
+
+        <div class="search-panel">
+          <span class="search-panel-label">Find food near you</span>
+          <div class="row location-row">
+            <label class="sr-only" for="area">Delivery area</label>
+            <select id="area" aria-label="Delivery area"></select>
+            <button type="button" class="btn outline" id="locate" hidden>📍 My location</button>
+          </div>
+          <form class="row" action="kitchens.html">
+            <label class="sr-only" for="hero-search">Search for a dish or kitchen</label>
+            <input id="hero-search" name="q" placeholder="Search dal baati, dosa, thali..." aria-label="Search for a dish or kitchen">
+            <button class="btn" type="submit">Search</button>
+          </form>
+        </div>
+
+        <div class="hero-trust" aria-label="Highlights">
+          <span><span class="dot" aria-hidden="true"></span>Verified home chefs</span>
+          <span><span class="dot" aria-hidden="true"></span>Freshly prepared</span>
+          <span><span class="dot" aria-hidden="true"></span>Local &amp; comforting</span>
+        </div>
+      </div>
+    </section>
+
+    <div id="content">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Browse by craving</span>
+          <h2>What are you craving?</h2>
+          <p>From everyday tiffins to regional favorites, find food that feels like home.</p>
+        </div>
+      </div>
+      <div class="categories" id="categories"></div>
+
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Close to you</span>
+          <h2>Nearby home chefs</h2>
+          <p>Trusted kitchens around your area, ready to cook something special.</p>
+        </div>
+        <a class="section-link" href="kitchens.html">See all kitchens <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <div class="grid" id="nearby"><div class="spinner"></div></div>
+
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Made with love</span>
+          <h2>Today's special</h2>
+          <p>Handpicked homemade dishes that customers are loving right now.</p>
+        </div>
+      </div>
+      <div class="grid foods" id="specials"></div>
+
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Most loved</span>
+          <h2>Popular homemade food</h2>
+          <p>Comforting classics and local favorites from our home kitchens.</p>
+        </div>
+        <a class="section-link" href="kitchens.html">Explore more <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <div class="grid foods" id="popular"></div>
+
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Picked for you</span>
+          <h2>Recommended for you</h2>
+          <p>Light, wholesome, and delicious options you can enjoy any day.</p>
+        </div>
+      </div>
+      <div class="grid foods" id="recommended"></div>
+
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Top rated</span>
+          <h2>Best rated home chefs</h2>
+          <p>Loved for taste, consistency, and that real ghar-ka-khana feeling.</p>
+        </div>
+      </div>
+      <div class="grid" id="best"></div>
+
+      <div class="cta-banner">
+        <div>
+          <h3>Cook from home. Share the love.</h3>
+          <p>Turn your recipes into a small business and reach hungry neighbors in your area.</p>
+        </div>
+        <a class="btn" href="chef.html">Start cooking with us</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">🍲</span><span>HOME</span> TIFFIN</a>
+        <p>Homemade food from trusted local kitchens. Fresh, comforting, and made with love.</p>
+      </div>
+      <div class="footer-links">
+        <a href="kitchens.html">Explore</a>
+        <a href="chef.html">Cook with us</a>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+      </div>
+      <div class="footer-copy">
+        <span>© 2026 HOME TIFFIN. A frontend demo project.</span>
+        <span>Made for home-cooked goodness.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

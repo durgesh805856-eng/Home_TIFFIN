@@ -1,0 +1,109 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage your HOME TIFFIN profile and saved delivery addresses.">
+  <title>Profile | HOME TIFFIN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="profile">
+  <header class="header">
+    <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">🍲</span><span>HOME</span> TIFFIN</a>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="kitchens.html">Explore</a>
+      <a href="chef.html">Cook with us</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="narrow" id="content" hidden>
+      <div class="page-hero page-hero-compact">
+        <span class="section-kicker">Your account</span>
+        <h1>Your profile</h1>
+        <p>Manage your personal details and delivery addresses for a smoother ordering experience.</p>
+      </div>
+
+      <form class="card" id="profile-form">
+        <div>
+          <span class="section-kicker">Personal details</span>
+          <h2 style="margin:6px 0 0; font-size:24px;">Profile information</h2>
+        </div>
+        <label>Email
+          <input name="email" disabled>
+        </label>
+        <label>Full name
+          <input name="full_name" required placeholder="Your full name">
+        </label>
+        <label>Mobile number
+          <input name="phone" inputmode="numeric" pattern="[6-9][0-9]{9}" title="10-digit Indian mobile number" placeholder="10-digit mobile number">
+        </label>
+        <button class="btn" type="submit">Save profile</button>
+      </form>
+
+      <div>
+        <div class="section-head" style="margin-top:10px;">
+          <div>
+            <span class="section-kicker">Delivery</span>
+            <h2>Saved addresses</h2>
+            <p>Add or update addresses so your homemade meals reach the right place.</p>
+          </div>
+        </div>
+        <div id="addresses"><div class="spinner"></div></div>
+      </div>
+
+      <form class="card" id="address-form">
+        <div>
+          <span class="section-kicker">Address</span>
+          <h3 id="address-title" style="font-size:24px; margin-top:6px;">Add an address</h3>
+        </div>
+        <label>Label
+          <input name="label" value="Home" required placeholder="Home, Work, etc.">
+        </label>
+        <label>House, street, landmark
+          <input name="line1" required minlength="5" placeholder="House no., street, landmark">
+        </label>
+        <label>Area
+          <select name="area"></select>
+        </label>
+        <label>Pincode
+          <input name="pincode" required inputmode="numeric" pattern="[1-9][0-9]{5}" placeholder="6-digit pincode">
+        </label>
+        <div class="actions">
+          <button class="btn green" id="address-save" type="submit">Add address</button>
+          <button type="button" class="btn outline" id="address-cancel" hidden>Cancel</button>
+        </div>
+      </form>
+
+      <button type="button" class="btn outline full" id="logout">Log out</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">🍲</span><span>HOME</span> TIFFIN</a>
+        <p>Homemade food from trusted local kitchens. Fresh, comforting, and made with love.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="kitchens.html">Explore</a>
+        <a href="chef.html">Cook with us</a>
+      </div>
+      <div class="footer-copy">
+        <span>© 2026 HOME TIFFIN. A frontend demo project.</span>
+        <span>Made for home-cooked goodness.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
